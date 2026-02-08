@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of farmer copy",
+  "description": "A comprehensive agricultural management system for tracking crops, expenses, sales, and profits with multi-language (Urdu/English) and multi-currency support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
